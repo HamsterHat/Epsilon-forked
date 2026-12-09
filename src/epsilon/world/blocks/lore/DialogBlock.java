@@ -11,6 +11,7 @@ import mindustry.world.Block;
 import mindustry.world.meta.BuildVisibility;
 import mindustry.ui.dialogs.BaseDialog;
 
+// test
 public class DialogBlock extends Block{
     public String imageName;
     public String dialogName;
